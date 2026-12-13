@@ -1,0 +1,4 @@
+bill/PayerAccountId,lineItem/UsageStartDate,lineItem/UnblendedCost,lineItem/UsageAmount,lineItem/UsageType,lineItem/CurrencyCode,lineItem/ResourceId,product/ProductName,product/region
+aws-001,2026-06-01,12.5,100,BoxUsage:m5.large,USD,i-aws001,Amazon EC2,us-east-1
+aws-002,2026-07-01,18.75,150,BoxUsage:m5.xlarge,USD,i-aws002,Amazon EC2,us-east-1
+aws-003,2026-08-01,15.2,120,BoxUsage:m5.large,USD,i-aws003,Amazon EC2,us-west-2
