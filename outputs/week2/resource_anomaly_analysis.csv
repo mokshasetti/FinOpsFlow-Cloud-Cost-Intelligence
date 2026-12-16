@@ -1,0 +1,7 @@
+UsageDate,ResourceId,DailyCost,Anomaly,AnomalyScore
+2026-06-01,i-aws001,12.5,False,0.0
+2026-06-01,vm-azure001,10.25,False,0.0
+2026-07-01,i-aws002,18.75,False,0.0
+2026-07-01,vm-azure002,16.8,False,0.0
+2026-08-01,i-aws003,15.2,False,0.0
+2026-08-01,vm-azure003,14.4,False,0.0

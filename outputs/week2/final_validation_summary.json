@@ -1,0 +1,11 @@
+{
+    "project": "FinOpsFlow",
+    "normalized_records": 6,
+    "normalized_columns": 21,
+    "unit_economics_records": 3,
+    "detected_anomalies": 0,
+    "clickhouse_benchmark": {
+        "status": "Not completed",
+        "reason": "Error HTTPConnectionPool(host='localhost', port=8123): Max retries exceeded with url: /?query_id=806cbcbe-ae5d-444c-b8e5-4ad118518890 (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=8123): Failed to establish a new connection: [Errno 111] Connection refused\")) executing HTTP request attempt 1 (http://localhost:8123)"
+    }
+}
