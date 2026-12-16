@@ -1,0 +1,22 @@
+SELECT
+    BillingAccountId,
+    SubAccountId,
+    COALESCE(BillingAccountId, SubAccountId) AS AccountId,
+    BillingCurrency,
+    CAST(ChargePeriodStart AS DATE) AS UsageDate,
+    ChargeCategory,
+    ChargeClass,
+    ConsumedQuantity,
+    ConsumedUnit,
+    BilledCost,
+    EffectiveCost,
+    ProviderName,
+    PublisherName,
+    InvoiceIssuerName,
+    ServiceCategory,
+    ServiceName,
+    ResourceId,
+    ResourceType,
+    RegionId,
+    PricingUnit
+FROM {{ source('raw', 'focus_billing') }}
