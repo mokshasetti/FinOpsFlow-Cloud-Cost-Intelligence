@@ -1,0 +1,38 @@
+version: 2
+
+models:
+  - name: stg_focus_billing
+    columns:
+      - name: AccountId
+        tests:
+          - not_null
+
+      - name: ProviderName
+        tests:
+          - not_null
+
+      - name: EffectiveCost
+        tests:
+          - not_null
+
+      - name: UsageDate
+        tests:
+          - not_null
+
+  - name: daily_cost_by_day
+    columns:
+      - name: Day
+        tests:
+          - not_null
+
+  - name: cost_by_account
+    columns:
+      - name: AccountId
+        tests:
+          - not_null
+
+  - name: cost_by_service_category
+    columns:
+      - name: ServiceCategory
+        tests:
+          - not_null
