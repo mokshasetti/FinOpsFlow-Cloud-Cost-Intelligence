@@ -1,0 +1,7 @@
+BillingAccountId,SubAccountId,BillingCurrency,ChargePeriodStart,ChargePeriodEnd,ChargeCategory,ChargeClass,ConsumedQuantity,ConsumedUnit,BilledCost,EffectiveCost,ProviderName,PublisherName,InvoiceIssuerName,ServiceCategory,ServiceName,ResourceId,ResourceType,RegionId,PricingUnit,UsageDate
+aws-001,,USD,2026-06-01,2026-06-02,Usage,,100,Hours,12.5,12.5,AWS,Amazon Web Services,Amazon Web Services,Compute,Amazon EC2,i-aws001,Virtual Machine,us-east-1,Hours,2026-06-01
+aws-002,,USD,2026-07-01,2026-07-02,Usage,,150,Hours,18.75,18.75,AWS,Amazon Web Services,Amazon Web Services,Compute,Amazon EC2,i-aws002,Virtual Machine,us-east-1,Hours,2026-07-01
+aws-003,,USD,2026-08-01,2026-08-02,Usage,,120,Hours,15.2,15.2,AWS,Amazon Web Services,Amazon Web Services,Compute,Amazon EC2,i-aws003,Virtual Machine,us-west-2,Hours,2026-08-01
+,az-001,USD,2026-06-01,2026-06-02,Usage,,100,Hours,10.25,10.25,Microsoft Azure,Microsoft,Microsoft,Compute,Virtual Machines,vm-azure001,Virtual Machine,eastus,Hours,2026-06-01
+,az-002,USD,2026-07-01,2026-07-02,Usage,,150,Hours,16.8,16.8,Microsoft Azure,Microsoft,Microsoft,Compute,Virtual Machines,vm-azure002,Virtual Machine,eastus,Hours,2026-07-01
+,az-003,USD,2026-08-01,2026-08-02,Usage,,120,Hours,14.4,14.4,Microsoft Azure,Microsoft,Microsoft,Compute,Virtual Machines,vm-azure003,Virtual Machine,westus,Hours,2026-08-01
