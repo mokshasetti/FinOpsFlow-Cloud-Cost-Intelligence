@@ -34,6 +34,10 @@ FinOpsFlow aims to address this challenge by developing a common data processing
 | FOCUS | Cloud cost standardization |
 | Matplotlib / Seaborn | Data visualization |
 | GitHub | Version control |
+|dbt | Data transformation and testing|
+|ClickHouse	| Planned large-scale OLAP benchmarking|
+|Isolation Forest | Cost anomaly detection|
+|HTML	| Dashboard presentation|
 
 # Project Modules
 
@@ -71,7 +75,28 @@ FinOpsFlow-Cloud-Cost-Intelligence/
 
 # Project Status
 
-Currently in the initial development phase. Data ingestion, standardization, analytical processing, and visualization modules will be implemented progressively.
+The FinOpsFlow project has completed its initial billing ingestion and Week 2 FOCUS-aligned normalization and analytics implementation.
+
+Completed components:
+
+- AWS and Azure mock billing data ingestion.
+- Parquet-based billing data storage.
+- DuckDB analytical database setup and query benchmarking.
+- FOCUS-aligned billing normalization.
+- dbt staging and analytical transformation models.
+- Daily cost, account-level cost, and service-category aggregation.
+- Unit economics calculations using synthetic DAU and API activity data.
+- Isolation Forest-based anomaly analysis.
+- HTML dashboard generation.
+- Week 1 and Week 2 implementation documentation and output files.
+
+Pending work:
+
+- ClickHouse 10-million-row performance benchmark.
+- Expanded testing with larger datasets.
+- Further validation of cost allocation, anomaly detection, and dashboard results.
+
+The project currently uses synthetic billing and operational datasets. Full FOCUS 1.0 certification and the ClickHouse performance target have not yet been established.
 
 # Expected Outcome
 
