@@ -1,0 +1,49 @@
+
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: focus_billing
+      - name: daily_active_users
+
+models:
+  - name: daily_unit_economics
+    description: Daily cloud cost and activity metrics.
+    columns:
+      - name: UsageDate
+        tests:
+          - not_null
+          - unique
+      - name: TotalCloudCost
+        tests:
+          - not_null
+      - name: DailyActiveUsers
+        tests:
+          - not_null
+
+  - name: cost_allocation_by_user_segment
+    description: Shared cloud cost allocated by active user segment.
+    columns:
+      - name: UsageDate
+        tests:
+          - not_null
+          - unique
+      - name: PremiumAllocatedCost
+        tests:
+          - not_null
+      - name: StandardAllocatedCost
+        tests:
+          - not_null
+
+  - name: api_cost_efficiency
+    description: Cloud cost efficiency measured against API requests.
+    columns:
+      - name: UsageDate
+        tests:
+          - not_null
+          - unique
+      - name: CostPerAPIRequest
+        tests:
+          - not_null
