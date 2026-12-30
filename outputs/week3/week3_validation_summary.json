@@ -1,0 +1,25 @@
+{
+    "Project": "FinOpsFlow",
+    "ImplementationWeek": "Week 3",
+    "BillingRecords": 6,
+    "ActivityRecords": 3,
+    "JoinedDailyRecords": 3,
+    "TotalCloudCost": 87.9,
+    "TotalActiveUserDays": 4978,
+    "TotalAPIRequests": 297716,
+    "AverageCostPerActiveUser": 0.018737289785937854,
+    "AverageCostPerAPIRequest": 0.00032022102695520704,
+    "CostAllocationReconciled": true,
+    "ValidationResults": {
+        "Billing records available": true,
+        "Activity records available": true,
+        "Daily join produced records": true,
+        "No missing daily cost values": true,
+        "No negative daily costs": true,
+        "Allocation reconciles": true,
+        "No negative API cost values": true,
+        "All daily active users are positive": true
+    },
+    "DashboardGenerated": true,
+    "dbtBuildStatus": "Success"
+}
