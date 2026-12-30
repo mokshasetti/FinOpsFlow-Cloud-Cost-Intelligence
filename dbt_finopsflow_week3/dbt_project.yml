@@ -1,0 +1,19 @@
+
+name: finopsflow_week3
+version: '1.0.0'
+config-version: 2
+
+profile: finopsflow_week3
+
+model-paths: ["models"]
+test-paths: ["tests"]
+
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  finopsflow_week3:
+    marts:
+      +materialized: table
