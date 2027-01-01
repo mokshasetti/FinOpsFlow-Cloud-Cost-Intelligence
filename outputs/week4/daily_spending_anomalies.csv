@@ -1,0 +1,4 @@
+UsageDate,DailyCloudSpend,BillingRecords,ActiveResources,SpendChange,SpendChangePercent,AnomalyScore,DetectionMethod,AnomalyStatus
+2026-06-01,22.75,2,2,,,-19.425000000000004,IQR Statistical Screening,Normal
+2026-07-01,35.55,2,2,12.799999999999997,56.26373626373624,-6.625000000000007,IQR Statistical Screening,Normal
+2026-08-01,29.6,2,2,-5.949999999999996,-16.736990154711663,-12.575000000000003,IQR Statistical Screening,Normal

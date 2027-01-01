@@ -1,0 +1,7 @@
+ProviderName,ServiceCategory,ResourceId,ResourceCost,BillingRecords,ActiveDays,FlaggedDays,AnomalyStatus
+AWS,Compute,i-aws001,12.5,1,1,0,Normal
+AWS,Compute,i-aws002,18.75,1,1,0,Normal
+AWS,Compute,i-aws003,15.2,1,1,0,Normal
+Microsoft Azure,Compute,vm-azure001,10.25,1,1,0,Normal
+Microsoft Azure,Compute,vm-azure002,16.8,1,1,0,Normal
+Microsoft Azure,Compute,vm-azure003,14.4,1,1,0,Normal
