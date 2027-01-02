@@ -1,0 +1,7 @@
+{
+    "alert_status": "No potential anomalies detected. No alert was required.",
+    "total_potential_anomalies": 0,
+    "total_cloud_cost": 87.9,
+    "notification_sent": false,
+    "notification_note": "No external notification was sent by this cell."
+}

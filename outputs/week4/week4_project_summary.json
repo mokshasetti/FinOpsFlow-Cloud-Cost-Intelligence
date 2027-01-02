@@ -1,0 +1,20 @@
+{
+    "Project": "FinOpsFlow - Cloud Cost Intelligence",
+    "Week": 4,
+    "Analysis": "Anomaly Detection and Dashboard Refinement",
+    "BillingRecords": 6,
+    "TotalCloudCost": 87.9,
+    "DailyRecordsAnalysed": 3,
+    "ResourcesAnalysed": 6,
+    "PotentialAnomalies": 0,
+    "SankeyLevels": [
+        "Cloud Provider",
+        "Service Category",
+        "Resource"
+    ],
+    "AlertStatus": "No potential anomalies detected. No alert was required.",
+    "NotificationSent": false,
+    "DashboardGenerated": true,
+    "ValidationStatus": "PASSED",
+    "OutputDirectory": "/content/FinOpsFlow-Cloud-Cost-Intelligence/outputs/week4"
+}
